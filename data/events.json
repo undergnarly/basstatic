@@ -1,5 +1,5 @@
 {
-  "settings": { "activeEventId": 9 },
+  "settings": { "activeEventId": 10 },
   "events": [
     {
       "id": 1,
@@ -545,7 +545,7 @@
     {
       "id": 9,
       "type": "full",
-      "status": "upcoming",
+      "status": "past",
       "title": "BASSTATIC x RASA x DAWN RAZOR",
       "subtitle": "No genre. Just pressure. Bass, percussion and forward-facing club music at Hue.",
       "date": "2026-10-16",
@@ -601,6 +601,60 @@
       "posterImage": "media/events/9/poster.webp",
       "bgMusic": "",
       "streamRecording": "https://youtu.be/SZmeGVPF7qo"
+    },
+    {
+      "id": 10,
+      "type": "full",
+      "status": "upcoming",
+      "title": "BASSTATIC presents THE GREYS",
+      "subtitle": "Incoming Transmission. The Greys with IMLINE, Muvs, Roza Mozes and Roba Grow.",
+      "date": "2026-11-13",
+      "doorsTime": "",
+      "venue": "Nuanu, Block 42",
+      "location": "Bali",
+      "prices": {},
+      "artists": [
+        {
+          "name": "The Greys",
+          "role": "OneFortyAsia",
+          "portraitPending": true,
+          "bio": "Birmingham-born and India-based, The Greys brings dubstep, dub and UK garage to the soundsystem: deep low end and 140 BPM pressure."
+        },
+        {
+          "name": "IMLINE",
+          "role": "DJ",
+          "portraitPending": true,
+          "bio": ""
+        },
+        {
+          "name": "Muvs",
+          "role": "DJ / Producer",
+          "photo": "media/artists/muvs.webp",
+          "bio": "UK garage, dubstep, jungle and drum & bass. Deep grooves and unexpected turns."
+        },
+        {
+          "name": "Roza Mozes",
+          "role": "DJ",
+          "photo": "media/artists/roza.webp",
+          "bio": "A 140 BPM backbone, moving through grime, halfstep, dub and footwork."
+        },
+        {
+          "name": "Roba Grow",
+          "role": "Basstatic Founder / DJ",
+          "photo": "media/artists/roba.webp",
+          "bio": "Soundsystem selections connecting dubstep, jungle and drum & bass."
+        }
+      ],
+      "mc": [],
+      "genres": ["Dubstep", "Dub", "UK Garage", "140"],
+      "ticketLink": "",
+      "guestlistEnabled": false,
+      "heroVideo": "",
+      "posterImage": "media/events/10/poster.webp",
+      "bgMusic": "",
+      "streamRecording": null,
+      "sourcePost": "https://www.instagram.com/p/DfRXwHKgGx0/",
+      "artistSource": "https://ra.co/events/2198725"
     }
   ]
 }

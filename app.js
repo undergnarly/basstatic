@@ -67,7 +67,14 @@ async function loadEventData() {
     // Hero CTA button
     const heroCta = document.querySelector('.hero__content > .btn--primary');
     if (heroCta) {
-      if (event.guestlistEnabled && heroCta.getAttribute('href') === '#guestlist') {
+      if (event.status === 'past') {
+        heroCta.href = '#event-summary';
+        heroCta.removeAttribute('target');
+        heroCta.removeAttribute('rel');
+        heroCta.textContent = 'Past Event';
+        heroCta.classList.add('btn--disabled');
+        heroCta.setAttribute('aria-disabled', 'true');
+      } else if (event.guestlistEnabled && heroCta.getAttribute('href') === '#guestlist') {
         // guestlist page — keep as is
       } else if (event.ticketLink) {
         heroCta.href = event.ticketLink;
@@ -113,7 +120,14 @@ async function loadEventData() {
         }
       });
     }
-    if (cardBtn && event.ticketLink && !event.guestlistEnabled) {
+    if (cardBtn && event.status === 'past') {
+      cardBtn.href = '#event-summary';
+      cardBtn.removeAttribute('target');
+      cardBtn.removeAttribute('rel');
+      cardBtn.textContent = 'Past Event';
+      cardBtn.classList.add('btn--disabled');
+      cardBtn.setAttribute('aria-disabled', 'true');
+    } else if (cardBtn && event.ticketLink && !event.guestlistEnabled) {
       cardBtn.href = event.ticketLink;
       cardBtn.target = '_blank';
       cardBtn.rel = 'noopener';
@@ -188,9 +202,11 @@ async function loadEventData() {
         const bio = hasBio ? `<p class="lineup-card__bio">${artist.bio}</p>` : '';
 
         const card = document.createElement('div');
-        card.className = 'lineup-card';
+        card.className = 'lineup-card' + (artist.portraitPending ? ' lineup-card--typographic' : '');
         card.innerHTML = `
-          <img class="lineup-card__photo lineup-card__photo--loading" src="${thumbSrc}" alt="${artist.name}">
+          ${artist.portraitPending
+            ? `<div class="lineup-card__identity"><span>Incoming Transmission</span>${artist.name}</div>`
+            : `<img class="lineup-card__photo lineup-card__photo--loading" src="${thumbSrc}" alt="${artist.name}">`}
           <div class="lineup-card__overlay"></div>
           <div class="lineup-card__content">
             <div class="lineup-card__header">
@@ -205,14 +221,14 @@ async function loadEventData() {
 
         // Progressive image load
         const thumbImg = card.querySelector('.lineup-card__photo');
-        if (photoSrc) {
+        if (thumbImg && photoSrc) {
           const fullImg = new Image();
           fullImg.onload = () => {
             thumbImg.src = fullImg.src;
             thumbImg.classList.remove('lineup-card__photo--loading');
           };
           fullImg.src = photoSrc.startsWith('/') ? photoSrc : '/' + photoSrc;
-        } else {
+        } else if (thumbImg) {
           thumbImg.classList.remove('lineup-card__photo--loading');
         }
 
