@@ -617,13 +617,15 @@
         {
           "name": "The Greys",
           "role": "OneFortyAsia",
-          "portraitPending": true,
+          "photo": "media/artists/the-greys.webp",
+          "thumb": "media/artists/the-greys-thumb.webp",
           "bio": "Birmingham-born and India-based, The Greys brings dubstep, dub and UK garage to the soundsystem: deep low end and 140 BPM pressure."
         },
         {
           "name": "IMLINE",
           "role": "DJ",
-          "portraitPending": true,
+          "photo": "media/artists/imline.webp",
+          "thumb": "media/artists/imline-thumb.webp",
           "bio": ""
         },
         {
