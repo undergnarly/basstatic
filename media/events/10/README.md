@@ -8,6 +8,9 @@
 - Short The Greys bio checked against the OneFortyAsia promoter listing: https://ra.co/events/2198725.
 - `poster.webp`: 971 × 1280, WebP quality 88, 228,250 bytes.
 - Doors time, ticket price and ticket URL have not been supplied. Leave those fields empty until confirmed.
-- The Greys and IMLINE use typographic cards until artist portraits are supplied.
+- Artist photos added 4 November 2026 from the artists' official SoundCloud profiles, downloaded at 1080 × 1080 and optimized to 900 × 900 WebP with 180 × 180 progressive thumbnails.
+  - The Greys: https://soundcloud.com/greysanonymous — https://i1.sndcdn.com/avatars-xyANC9oqYM4o4pUI-lvQyOw-t1080x1080.jpg.
+  - IMLINE: https://soundcloud.com/imlinedubz — https://i1.sndcdn.com/avatars-uENmiv1ddPzc3aPa-cr7VBQ-t1080x1080.jpg.
+  - IMLINE's profile is linked from the promoter introduction at https://t.me/dubraw/876 and identifies Instagram `imlineimline` and EXIT Asia.
 
 Published surfaces: homepage and `/events/10`. Event 9 (Rasa × Dawn Razor) is archived.
