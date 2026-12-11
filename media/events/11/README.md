@@ -16,4 +16,4 @@ Updated 11 December 2026 from the event materials in Basstatic Crew and the publ
 
 Event 11 is active on `/` and `/events/11`; event 10 (The Greys) is archived with its original artwork and artist photos.
 
-Verification: homepage and event page at 390 and 1440 px; video loading and mute state; pause control; reduced-motion preference; active Megatix links; JSON and MusicEvent metadata; archive page regression.
+Verification: homepage and event page at 390 and 1440 px; video loading and mute state; reduced-motion preference; active Megatix links; JSON and MusicEvent metadata; archive page regression. The visible animation pause button was removed on 11 December; reduced-motion support is retained.

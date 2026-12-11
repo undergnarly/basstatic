@@ -38,6 +38,5 @@ body { background-image: none; }
 .guestlist-note { margin-top: 12px; }
 .video-embed { margin-top: 20px; }
 .video-link { display: inline-block; margin-top: 12px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-.hero-motion-toggle { margin-top: 12px; padding: 7px 12px; font: inherit; font-size: 12px; color: var(--text-dim); background: transparent; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
 :focus-visible { outline: 3px solid #7b2397; outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

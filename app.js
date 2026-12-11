@@ -380,24 +380,15 @@ if (form) {
 const bgMusic = document.getElementById('bg-music');
 const soundToggle = document.getElementById('sound-toggle');
 const heroVideo = document.querySelector('.hero__poster video');
-const heroMotionToggle = document.getElementById('hero-motion-toggle');
-if (heroVideo && heroMotionToggle) {
+if (heroVideo && heroVideo.hasAttribute('data-respect-reduced-motion')) {
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const updateMotionLabel = () => {
-    heroMotionToggle.textContent = heroVideo.paused ? 'Play animation' : 'Pause animation';
-  };
   const applyMotionPreference = () => {
-    if (motionPreference.matches) heroVideo.pause();
-    updateMotionLabel();
+    if (motionPreference.matches) {
+      heroVideo.removeAttribute('autoplay');
+      heroVideo.pause();
+    }
   };
-  heroVideo.addEventListener('play', updateMotionLabel);
-  heroVideo.addEventListener('pause', updateMotionLabel);
   motionPreference.addEventListener('change', applyMotionPreference);
-  heroMotionToggle.addEventListener('click', () => {
-    if (heroVideo.paused) heroVideo.play().catch(updateMotionLabel);
-    else heroVideo.pause();
-  });
-  if (motionPreference.matches) heroVideo.removeAttribute('autoplay');
   applyMotionPreference();
 }
 const soundMedia = heroVideo || bgMusic;
