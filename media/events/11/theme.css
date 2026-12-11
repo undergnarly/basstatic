@@ -1,0 +1,43 @@
+:root {
+  --bg: #fff8ec;
+  --bg-card: #fffdf7;
+  --bg-input: #fffdf7;
+  --border: #c8bea8;
+  --text: #20263a;
+  --text-dim: #565972;
+  --accent: #1654b8;
+  --accent-dim: #103e89;
+}
+
+body { background-image: none; }
+.nav { background: rgba(255, 248, 236, 0.96); }
+.nav__logo-img, .footer__logo-img { filter: brightness(0); }
+.hero { min-height: auto; display: block; padding-top: 76px; background: var(--bg); }
+.hero .hero__poster { position: relative; inset: auto; }
+.hero .hero__poster video { display: block; width: 100%; height: auto; aspect-ratio: 848 / 816; object-fit: contain; background: #fff8ec; }
+.hero .hero__poster::after { display: none; }
+.hero .hero__content { position: relative; inset: auto; padding: 20px 20px 0; }
+.btn--primary, .btn--small { color: #fff; }
+.event-kicker { color: #b02330; }
+.section__title { text-wrap: balance; }
+.event-card--featured { box-shadow: none; }
+.section--dark { background: #f3ecdd; }
+.section--dark .section__title, .section--dark .media-tab { color: var(--text); }
+.section--dark .media-tab.active { color: #fff; }
+.lineup-card__role { color: #eee4ce; }
+.lineup-card--typographic { background: #174a70; }
+.lineup-card__identity { padding: 32px 24px; color: #fff8ec; font-family: var(--font-display); font-size: 52px; line-height: 1; text-transform: uppercase; overflow-wrap: anywhere; }
+.lineup-card__identity span { display: block; margin-bottom: 24px; font-family: var(--font); font-size: 12px; line-height: 1.5; }
+.lineup-card__more { color: #fff8ec; background: rgba(255,248,236,0.12); border-color: rgba(255,248,236,0.3); }
+.lineup-card__more:hover { background: rgba(255,248,236,0.24); }
+.section-about .section__title, .section-about .section__text { color: #fff8ec; }
+.section-about .btn--outline { color: #fff8ec; border-color: #fff8ec; }
+.event-copy { margin-top: 12px; }
+.event-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.event-actions .btn--outline { color: var(--accent); border-color: var(--accent); }
+.guestlist-note { margin-top: 12px; }
+.video-embed { margin-top: 20px; }
+.video-link { display: inline-block; margin-top: 12px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.hero-motion-toggle { margin-top: 12px; padding: 7px 12px; font: inherit; font-size: 12px; color: var(--text-dim); background: transparent; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; }
+:focus-visible { outline: 3px solid #7b2397; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

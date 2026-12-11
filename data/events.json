@@ -1,5 +1,5 @@
 {
-  "settings": { "activeEventId": 10 },
+  "settings": { "activeEventId": 11 },
   "events": [
     {
       "id": 1,
@@ -605,7 +605,7 @@
     {
       "id": 10,
       "type": "full",
-      "status": "upcoming",
+      "status": "past",
       "title": "BASSTATIC presents THE GREYS",
       "subtitle": "Incoming Transmission. The Greys with IMLINE, Muvs, Roza Mozes and Roba Grow.",
       "date": "2026-11-13",
@@ -657,6 +657,56 @@
       "streamRecording": null,
       "sourcePost": "https://www.instagram.com/p/DfRXwHKgGx0/",
       "artistSource": "https://ra.co/events/2198725"
+    },
+    {
+      "id": 11,
+      "type": "full",
+      "status": "upcoming",
+      "title": "BASSTATIC x PURE! — X-MAS BASS SESSION",
+      "subtitle": "Basstatic Crew meets PURE! Deep bass and a Christmas gathering at Block 42.",
+      "date": "2026-12-26",
+      "doorsTime": "19:00",
+      "venue": "Nuanu, Block 42",
+      "location": "Bali",
+      "prices": { "earlyBird": "Rp 150K", "general": "Rp 200K" },
+      "artistCardLabel": "Basstatic x Pure!",
+      "artists": [
+        { "name": "Bian", "role": "DJ", "portraitPending": true, "bio": "" },
+        { "name": "Linda", "role": "DJ", "portraitPending": true, "bio": "" },
+        {
+          "name": "Vokvi",
+          "role": "Basstatic Crew",
+          "photo": "media/artists/vokvi.webp",
+          "bio": "Deep digging and modern, experimental bass selections."
+        },
+        {
+          "name": "Muvs",
+          "role": "Basstatic Crew / Producer",
+          "photo": "media/artists/muvs.webp",
+          "bio": "UK garage, dubstep, jungle and drum & bass. Deep grooves and unexpected turns."
+        },
+        {
+          "name": "Roba Grow",
+          "role": "Basstatic Founder / DJ",
+          "photo": "media/artists/roba.webp",
+          "bio": "Soundsystem selections connecting dubstep, jungle and drum & bass."
+        },
+        {
+          "name": "Roza Mozes",
+          "role": "Basstatic Crew",
+          "photo": "media/artists/roza.webp",
+          "bio": "A 140 BPM backbone, moving through grime, halfstep, dub and footwork."
+        }
+      ],
+      "mc": [],
+      "genres": ["Bass", "Dubstep", "UK Garage", "Jungle"],
+      "ticketLink": "https://megatix.co.id/events/basstatic-december-edition-x-bass-party",
+      "guestlistEnabled": false,
+      "heroVideo": "media/events/11/hero.mp4",
+      "posterImage": "media/events/11/poster.webp",
+      "bgMusic": "",
+      "streamRecording": "https://youtu.be/dqO2JopP74w",
+      "sourcePost": "https://www.instagram.com/p/DfglHajEciC/"
     }
   ]
 }
