@@ -663,39 +663,48 @@
       "type": "full",
       "status": "upcoming",
       "title": "BASSTATIC x PURE! — X-MAS BASS SESSION",
-      "subtitle": "Basstatic Crew meets PURE! Deep bass and a Christmas gathering at Block 42.",
+      "subtitle": "PURE! Records and Basstatic Crew",
       "date": "2026-12-26",
       "doorsTime": "19:00",
       "venue": "Nuanu, Block 42",
       "location": "Bali",
       "prices": { "earlyBird": "Rp 150K", "general": "Rp 200K" },
-      "artistCardLabel": "Basstatic x Pure!",
       "artists": [
-        { "name": "Bian", "role": "DJ", "portraitPending": true, "bio": "" },
-        { "name": "Linda", "role": "DJ", "portraitPending": true, "bio": "" },
+        {
+          "name": "Bian",
+          "role": "PURE! Records",
+          "photo": "media/artists/bian.webp",
+          "bio": "As DJ Basiccc, Bian threads footwork rhythms through jungle breaks on the Kiss of Death EP."
+        },
+        {
+          "name": "Linda",
+          "role": "PURE! Records",
+          "photo": "media/artists/linda.webp",
+          "bio": "The DJ behind Future Proof on Headstream pairs deep house and techno with heavy percussion."
+        },
         {
           "name": "Vokvi",
           "role": "Basstatic Crew",
           "photo": "media/artists/vokvi.webp",
-          "bio": "Deep digging and modern, experimental bass selections."
+          "bio": "A surf photographer and DJ with an ear for experimental bass and offbeat rhythms."
         },
         {
           "name": "Muvs",
-          "role": "Basstatic Crew / Producer",
+          "role": "Basstatic Crew",
           "photo": "media/artists/muvs.webp",
-          "bio": "UK garage, dubstep, jungle and drum & bass. Deep grooves and unexpected turns."
+          "bio": "On Veiled, the Bali-based producer layers bamboo flute and oud over dubstep and trap."
         },
         {
           "name": "Roba Grow",
-          "role": "Basstatic Founder / DJ",
+          "role": "Basstatic Founder",
           "photo": "media/artists/roba.webp",
-          "bio": "Soundsystem selections connecting dubstep, jungle and drum & bass."
+          "bio": "From Thailand to Bali, Roba Grow has built Basstatic around dubstep, jungle and drum & bass."
         },
         {
           "name": "Roza Mozes",
           "role": "Basstatic Crew",
           "photo": "media/artists/roza.webp",
-          "bio": "A 140 BPM backbone, moving through grime, halfstep, dub and footwork."
+          "bio": "Roza moves between grime, dub and halfstep, with 140 BPM at the heart of her sets."
         }
       ],
       "mc": [],
@@ -705,8 +714,7 @@
       "heroVideo": "media/events/11/hero.mp4",
       "posterImage": "media/events/11/poster.webp",
       "bgMusic": "",
-      "streamRecording": "https://youtu.be/dqO2JopP74w",
-      "sourcePost": "https://www.instagram.com/p/DfglHajEciC/"
+      "streamRecording": "https://youtu.be/dqO2JopP74w"
     }
   ]
 }
