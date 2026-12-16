@@ -97,7 +97,7 @@
   <link rel="preload" href="/data/events.json" as="fetch" crossorigin>
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/style.css?v=6">
-  <link rel="stylesheet" href="/media/events/11/theme.css">
+  <link rel="stylesheet" href="/media/events/11/theme.css?v=lineup">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -107,70 +107,74 @@
 
   <nav class="nav">
     <a href="/" class="nav__logo"><img src="/logo.webp" alt="BASSTATIC" class="nav__logo-img">BASSTATIC</a>
-    <div class="nav__links"><a href="/">Home</a><a href="/about">About</a></div>
+    <div class="nav__links">
+      <a href="#lineup">Line-up</a>
+      <a href="/about">About</a>
+      <a href="/">Home</a>
+      <a href="#tickets" class="nav__cta">Tickets</a>
+    </div>
   </nav>
 
   <section class="hero">
     <div class="hero__poster">
       <video src="/media/events/11/hero.mp4" poster="/media/events/11/poster.webp" width="848" height="816" autoplay loop muted playsinline preload="metadata" data-respect-reduced-motion aria-label="Animated poster for Basstatic x PURE!, 26 December at Block 42"></video>
     </div>
-    <div class="hero__content">
+    <div class="hero__content" id="event-summary">
+      <p class="event-kicker">X-mas bass session</p>
+      <h1 class="section__title">BASSTATIC <span>×</span> <em>PURE!</em></h1>
+      <p class="show-time"><time datetime="2026-12-26T19:00:00+08:00">Sat, 26 December 2026 &middot; 7 PM</time></p>
+      <p class="show-place">Block 42, Nuanu, Bali</p>
       <a href="https://megatix.co.id/events/basstatic-december-edition-x-bass-party" target="_blank" rel="noopener" class="btn btn--primary">Get Tickets</a>
+      <a href="#story-guestlist" class="guest-link">Join the guest list</a>
+      <p class="section__text event-copy">Bian and Linda join the Basstatic crew for our last dance of 2026. Expect deep dubstep, UK garage and jungle on the Block 42 sound system.</p>
     </div>
   </section>
 
-  <section class="section" id="event-summary">
-    <p class="event-kicker">X-mas bass session</p>
-    <h1 class="section__title">BASSTATIC x PURE!</h1>
-    <p class="section__text">Saturday, 26 December 2026<br>Block 42, Nuanu, Bali &middot; From 7 PM</p>
-    <p class="section__text event-copy">A Christmas night with Basstatic Crew and PURE! Deep bass, good music and a great sound system. Come and enjoy the last Basstatic gathering of 2026 with us.</p>
-  </section>
-
   <section class="section" id="lineup">
-    <h2 class="section__title">Line-Up</h2>
-    <p class="section__sub" id="event-subtitle">Basstatic Crew meets PURE!</p>
-    <div class="lineup-slider" id="lineup-slider"></div>
-    <div class="lineup-dots" id="lineup-dots"></div>
+    <h2 class="section__title">Line-up</h2>
+    <div class="artist-grid" id="lineup-slider"></div>
     <p class="section__text" id="lineup-note">Bian &middot; Linda &middot; Vokvi &middot; Muvs &middot; Roba Grow &middot; Roza Mozes</p>
   </section>
 
   <section class="section" id="session">
     <h2 class="section__title">On the System</h2>
-    <p class="section__text">Get into the sound with Roba Grow b2b Muvs: deep dubstep and 140 BPM pressure, recorded at Nuanu.</p>
+    <p class="section__text">Roba Grow b2b Muvs at Nuanu. Deep dubstep at 140 BPM, recorded in September.</p>
     <div class="video-embed">
       <iframe src="https://www.youtube-nocookie.com/embed/dqO2JopP74w" title="Roba Grow b2b Muvs x BASSTATIC | DJ Set" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
     <a class="video-link" href="https://youtu.be/dqO2JopP74w" target="_blank" rel="noopener">Watch the full set on YouTube</a>
   </section>
 
+  <div class="admission">
   <section class="section" id="tickets">
     <h2 class="section__title">Tickets</h2>
     <div class="event-card event-card--featured">
       <div class="event-card__date"><span class="event-card__day">26</span><span class="event-card__month">DEC</span></div>
       <div class="event-card__info">
-        <h3 class="event-card__name">BASSTATIC x PURE!</h3>
+        <h3 class="event-card__name" data-short-title>BASSTATIC x PURE!</h3>
         <p class="event-card__detail">Nuanu, Block 42 &middot; Bali</p>
         <p class="event-card__detail" id="event-doors">Doors from 7 PM</p>
         <p class="event-card__detail" id="event-prices">Early Bird: Rp 150K &middot; General Admission: Rp 200K</p>
         <a href="https://megatix.co.id/events/basstatic-december-edition-x-bass-party" target="_blank" rel="noopener" class="btn btn--small">Get Tickets</a>
       </div>
     </div>
-    <p class="section__text event-copy">Paid tickets include entry to Nuanu and one drink. See current ticket options on Megatix.</p>
+    <p class="section__text event-copy">Includes Nuanu entry and one drink. Check availability on Megatix.</p>
   </section>
 
   <section class="section" id="story-guestlist">
     <h2 class="section__title">Join the Guest List</h2>
-    <p class="section__text">Share the event post to your Instagram Story and tag <strong>@basstatic_soundsystem</strong>. Your repost gets you on the guest list. Private account? Send a screenshot by Instagram DM.</p>
+    <p class="section__text">For free entry, share the 26 December post to your Instagram Story and tag <strong>@basstatic_soundsystem</strong>. If your account is private, DM us a screenshot.</p>
     <div class="event-actions">
       <a href="https://www.instagram.com/basstatic_soundsystem/" target="_blank" rel="noopener" class="btn btn--outline">Basstatic on Instagram</a>
     </div>
   </section>
+  </div>
 
   <section class="section" id="past-events"><h2 class="section__title">Past Events</h2><div class="events-grid" id="events-grid"></div></section>
   <footer class="footer">
     <img src="/logo.webp" alt="BASSTATIC" class="footer__logo-img"><span class="footer__logo">BASSTATIC</span>
     <p class="footer__copy">&copy; 2020&ndash;2026 &mdash; Bali, Indonesia</p>
   </footer>
-  <script src="/app.js?v=event11-no-pause"></script>
+  <script src="/app.js?v=event11-lineup"></script>
 </body>
 </html>

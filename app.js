@@ -24,7 +24,7 @@ async function loadEventData() {
     // Hero media (only on main pages, not on /events/ subpages)
     if (!isEventPage) {
       const heroVideo = document.querySelector('.hero__poster video');
-      if (heroVideo && event.heroVideo) {
+      if (heroVideo && event.heroVideo && heroVideo.getAttribute('src') !== '/' + event.heroVideo) {
         heroVideo.src = '/' + event.heroVideo;
         heroVideo.poster = '/' + event.posterImage;
       }
@@ -110,7 +110,7 @@ async function loadEventData() {
       cardDay.textContent = d.getDate();
       cardMonth.textContent = d.toLocaleString('en', { month: 'short' }).toUpperCase();
     }
-    if (cardName) cardName.textContent = event.title;
+    if (cardName && !cardName.hasAttribute('data-short-title')) cardName.textContent = event.title;
     if (cardDetail) {
       // Find the venue detail line (not the "Free Entry" line)
       const details = document.querySelectorAll('.event-card__detail');
@@ -191,7 +191,26 @@ async function loadEventData() {
         return;
       }
 
-      allArtists.forEach((artist, i) => {
+      const gridLayout = slider.classList.contains('artist-grid');
+      allArtists.forEach(artist => {
+        if (gridLayout) {
+          const profile = document.createElement('article');
+          profile.className = 'artist';
+          const portrait = document.createElement('img');
+          portrait.src = '/' + (artist.photo || event.posterImage);
+          portrait.loading = 'lazy';
+          portrait.alt = '';
+          const name = document.createElement('h3');
+          name.textContent = artist.name;
+          const role = document.createElement('p');
+          role.className = 'artist__role';
+          role.textContent = artist.role;
+          const bio = document.createElement('p');
+          bio.textContent = artist.bio;
+          profile.append(portrait, name, role, bio);
+          slider.appendChild(profile);
+          return;
+        }
         const hasBio = Boolean(artist.bio);
         const photoSrc = artist.photo || event.posterImage || '';
         const thumbSrc = artist.thumb
@@ -289,7 +308,8 @@ async function loadEventData() {
     // Past events grid
     const grid = document.getElementById('events-grid');
     if (grid) {
-      const pastEvents = data.events.filter(e => e.id !== eventId && e.status === 'past');
+      const pastEvents = data.events.filter(e => e.id !== eventId && e.status === 'past')
+        .sort((a, b) => b.date.localeCompare(a.date));
       pastEvents.forEach(ev => {
         const d = new Date(ev.date + 'T00:00:00');
         const card = document.createElement('div');
@@ -544,7 +564,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const target = document.querySelector(anchor.getAttribute('href'));
     if (target) {
       e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.scrollIntoView({ block: 'start' });
     }
   });
 });
