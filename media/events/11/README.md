@@ -10,9 +10,20 @@ Updated 11 December 2026 from the event materials in Basstatic Crew and the publ
 - Current promo: `IMG_0937.mp4`, shared on 10 December. Optimized for the site as `hero.mp4`: H.264, 640 × 616, 9.97 seconds, 1,390,604 bytes, no audio track.
 - Poster: https://media.megatix.com.au/e/80230/0Vof3S9UTaAEC3BW3hnOdjekN2lIVfA3kqzQ54JS.jpg. Optimized as 800 × 800 WebP, 228,168 bytes.
 - Guest list instructions are from Megatix: repost the event on Instagram Stories and tag `@basstatic_soundsystem`; private accounts send a screenshot by Instagram DM. No website registration form is provided.
-- Bian and Linda use typographic artist cards; no unverified portraits or biographies were added.
 - Session preview shared in the chat on 6 December: https://youtu.be/dqO2JopP74w (Roba Grow b2b Muvs, recorded September 2026; a sound preview, not a recording of this future event).
-- Instagram reference from the chat: https://www.instagram.com/p/DfglHajEciC/. Its content could not be independently fetched, so the page links to the official Basstatic profile for the current post.
+- The [November PURE! Sessions post](https://www.instagram.com/p/DfglHajEciC/) tags Linda. The December guest list links to the [Basstatic profile](https://www.instagram.com/basstatic_soundsystem/).
+
+## Artist sources checked 17 December 2026
+
+The [PURE! Records deck](https://www.scribd.com/document/890136671/PURE-Records-Deck) lists both @djbasiccc and @theresonlyonelinda. The two new portraits are 500 × 500 WebP copies of the artists' public SoundCloud profile images.
+
+- Bian — [Instagram](https://www.instagram.com/djbasiccc/) uses the display name bian. The [PURE! release credits](https://purerecords.bandcamp.com/album/kiss-of-death) name Bian Radityatama, matching the name and Bali location on the [SoundCloud profile used for the photo](https://soundcloud.com/thisisbian). The separate djbasiccc avatar is a graphic.
+- Linda — [Resident Advisor](https://ra.co/dj/linda) lists both handles. [Instagram](https://www.instagram.com/theresonlyonelinda/) and [SoundCloud](https://soundcloud.com/theonlylinda) use the same portrait. SoundCloud also describes her Future Proof show.
+- Vokvi and Roba Grow — [Basstatic Chapter One](https://megatix.co.id/events/basstatic-chapter-one).
+- Muvs — [Veiled](https://muvs.dev/music).
+- Roza Mozes — [Batik Boy Radio 054](https://www.batikboy.com/pages/batik-boy-radio) and the published [Basstatic lineup](https://basstatic.net/events/9/).
+
+The four existing Basstatic crew portraits are unchanged. The two-column mobile and three-column desktop layouts show all six bios inline. Checked both event routes locally, including 320 px and 1440 px layouts, artist image loading, links, muted hero and the archived November event.
 
 Event 11 is active on `/` and `/events/11`; event 10 (The Greys) is archived with its original artwork and artist photos.
 
