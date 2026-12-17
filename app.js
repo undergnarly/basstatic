@@ -335,15 +335,21 @@ async function loadEventData() {
 // Load data as soon as possible
 loadEventData();
 
-// ========== MEDIA TABS ==========
-document.querySelectorAll('.media-tab').forEach(tab => {
-  tab.addEventListener('click', () => {
-    document.querySelectorAll('.media-tab').forEach(t => t.classList.remove('active'));
-    document.querySelectorAll('.media-content').forEach(c => c.classList.add('hidden'));
-    tab.classList.add('active');
-    document.getElementById('tab-' + tab.dataset.tab).classList.remove('hidden');
+// Do not leave archive audio playing behind the live sets.
+const archive = document.querySelector('.clip-archive');
+if (archive) {
+  const clips = archive.querySelectorAll('video');
+  const pauseOthers = active => clips.forEach(clip => {
+    if (clip !== active) clip.pause();
   });
-});
+  archive.addEventListener('toggle', () => {
+    if (!archive.open) pauseOthers();
+  });
+  clips.forEach(clip => clip.addEventListener('play', () => pauseOthers(clip)));
+  document.querySelectorAll('#media a').forEach(link => {
+    link.addEventListener('click', () => pauseOthers());
+  });
+}
 
 // ========== CONTACT FIELD PLACEHOLDER ==========
 const placeholders = {

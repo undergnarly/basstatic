@@ -101,7 +101,7 @@
   <link rel="preload" href="/data/events.json" as="fetch" crossorigin>
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/style.css?v=6">
-  <link rel="stylesheet" href="/media/events/11/theme.css?v=lineup">
+  <link rel="stylesheet" href="/media/events/11/theme.css?v=sets">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -114,7 +114,7 @@
     <div class="nav__links">
       <a href="#lineup">Line-up</a>
       <a href="/about">About</a>
-      <a href="/">Home</a>
+      <a href="#media">Media</a>
       <a href="#tickets" class="nav__cta">Tickets</a>
     </div>
   </nav>
@@ -140,13 +140,43 @@
     <p class="section__text" id="lineup-note">Bian &middot; Linda &middot; IMLINE &middot; Vokvi &middot; Muvs &middot; Roba Grow &middot; Roza Mozes</p>
   </section>
 
-  <section class="section" id="session">
-    <h2 class="section__title">On the System</h2>
-    <p class="section__text">Roba Grow b2b Muvs at Nuanu. Deep dubstep at 140 BPM, recorded in September.</p>
-    <div class="video-embed">
-      <iframe src="https://www.youtube-nocookie.com/embed/dqO2JopP74w" title="Roba Grow b2b Muvs x BASSTATIC | DJ Set" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  <section class="section" id="media" aria-labelledby="sets-title">
+    <div class="sets-heading" id="session">
+      <h2 class="section__title" id="sets-title">Live sets</h2>
+      <a href="https://www.youtube.com/@basstaticx/videos" target="_blank" rel="noopener">BASSTATIC on YouTube ↗</a>
     </div>
-    <a class="video-link" href="https://youtu.be/dqO2JopP74w" target="_blank" rel="noopener">Watch the full set on YouTube</a>
+    <p class="section__text">Recorded at Nuanu, Bali &middot; September 2026</p>
+    <div class="set-grid">
+      <article>
+        <a href="https://www.youtube.com/watch?v=0BI8JtOdsvI" target="_blank" rel="noopener">
+          <div class="set-preview">
+            <img loading="lazy" src="/media/anna-morgan-nuanu.webp" width="960" height="540" alt="">
+            <span>1:00:08</span>
+          </div>
+          <h3>Anna Morgan</h3>
+          <p>Jungle, footwork &amp; dubstep</p>
+          <span class="set-link">Watch on YouTube ↗</span>
+        </a>
+      </article>
+      <article>
+        <a href="https://www.youtube.com/watch?v=dqO2JopP74w" target="_blank" rel="noopener">
+          <div class="set-preview">
+            <img loading="lazy" src="/media/roba-grow-muvs-nuanu.webp" width="960" height="540" alt="">
+            <span>1:14:27</span>
+          </div>
+          <h3>Roba Grow b2b Muvs</h3>
+          <p>Deep dubstep &middot; 140 BPM</p>
+          <span class="set-link">Watch on YouTube ↗</span>
+        </a>
+      </article>
+    </div>
+    <details class="clip-archive">
+      <summary>From the archive</summary>
+      <div class="set-grid">
+        <video src="/videos/fest-vert.mp4" controls playsinline preload="none" aria-label="Basstatic festival video"></video>
+        <video src="/videos/phangan.mp4" controls playsinline preload="none" aria-label="Basstatic in Koh Phangan"></video>
+      </div>
+    </details>
   </section>
 
   <div class="admission">
@@ -179,6 +209,6 @@
     <img src="/logo.webp" alt="BASSTATIC" class="footer__logo-img"><span class="footer__logo">BASSTATIC</span>
     <p class="footer__copy">&copy; 2020&ndash;2026 &mdash; Bali, Indonesia</p>
   </footer>
-  <script src="/app.js?v=event11-lineup"></script>
+  <script src="/app.js?v=event11-sets"></script>
 </body>
 </html>
