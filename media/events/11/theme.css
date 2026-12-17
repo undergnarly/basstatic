@@ -15,6 +15,37 @@ body { max-width: 1080px; background-image: none; }
 .nav__links { gap: clamp(10px, 3vw, 28px); }
 .nav a { display: flex; align-items: center; min-height: 44px; }
 .nav__cta { font-weight: 700; }
+.snow-toggle:not([hidden]) {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  height: 44px;
+  margin: 0 auto 0 8px;
+  cursor: pointer;
+  background: none;
+  color: var(--accent);
+  border: none;
+  border-radius: 50%;
+}
+.snow-toggle svg { padding: 6px; width: 35px; height: 35px; border-radius: 50%; background: #e0ecff; }
+.snow-toggle[aria-pressed="true"] svg { color: white; background: var(--accent); }
+.snow-toggle:hover svg { outline: 1px solid var(--accent); }
+.snowfall { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 90; }
+.snowfall svg { position: absolute; top: -26px; color: #397edf; animation: snow-fall linear infinite; }
+.snowfall svg:nth-child(3n) { color: #9073ce; }
+.snowfall svg:nth-child(4n) { color: #fff; }
+@keyframes snow-fall {
+  0% { transform: translate(0, 0); opacity: 0; }
+  12% { opacity: .55; }
+  32% { transform: translate(var(--drift), 32vh) rotate(80deg); }
+  65% { transform: translate(0, 65vh) rotate(155deg); opacity: .38; }
+  100% { transform: translate(var(--drift), calc(100vh + 42px)) rotate(240deg); opacity: 0; }
+}
+@media (max-width: 440px) {
+  .nav { padding-inline: 12px; }
+  .snow-toggle:not([hidden]) { margin-left: 0; }
+  .nav__links { gap: 10px; }
+}
 .nav__logo-img, .footer__logo-img { filter: brightness(0); }
 .section { max-width: none; padding-block: 32px; }
 .hero { min-height: auto; display: grid; gap: 24px; padding: 80px 20px 34px; align-items: center; }
@@ -90,6 +121,10 @@ body { max-width: 1080px; background-image: none; }
   .guest-link { margin-left: 10px; font-size: 13px; }
   .artist p { font-size: 13px; }
   .artist .artist__role { font-size: 10px; letter-spacing: .02em; }
+}
+@media (max-width: 359px) {
+  .nav__logo-img { display: none; }
+  .nav__logo { letter-spacing: .5px; }
 }
 @media (min-width: 540px) and (max-width: 759px) {
   .hero { max-width: 510px; margin-inline: auto; }
