@@ -66,6 +66,14 @@ body { max-width: 1080px; background-image: none; }
 .event-kicker { color: #b02330; font-size: 13px; }
 .section__title { text-wrap: balance; line-height: 1.16; font-size: clamp(30px, 4vw, 42px); margin-bottom: 18px; }
 #lineup, #media, .admission, #past-events { border-top: 1px solid var(--border); }
+.set-times { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.set-times h3 { font-size: 18px; }
+.set-times p { font-size: 13px; color: var(--text-dim); }
+.timetable { max-width: none; margin: 10px 0 32px; border-color: var(--border); }
+.timetable__row { gap: 12px; padding: 12px 0; border-color: var(--border); }
+.timetable__time { font-variant-numeric: tabular-nums; min-width: 55px; }
+.timetable__row:last-child .timetable__time::after { content: '27 Dec'; display: block; font-size: 12px; }
+.timetable__act { flex: 1; text-align: left; font-weight: 500; text-wrap: balance; }
 .artist-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; }
 .artist img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 30%; border-radius: 8px; background: var(--bg-card); }
 .artist h3, .set-grid h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(22px, 3vw, 30px); line-height: 1.15; margin: 13px 0 5px; }
@@ -107,9 +115,6 @@ body { max-width: 1080px; background-image: none; }
   .hero { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
   .hero .hero__poster { border-radius: 0; }
   .hero .hero__content { padding-inline: 20px; }
-  .artist:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; grid-template-rows: auto auto 1fr; }
-  .artist:last-child:nth-child(odd) img { grid-row: 1 / 4; }
-  .artist:last-child:nth-child(odd) h3 { margin-top: 0; }
 }
 @media (max-width: 374px) {
   .nav { padding-inline: 12px; }
@@ -134,9 +139,8 @@ body { max-width: 1080px; background-image: none; }
   .hero h1 { font-size: clamp(42px, 5.6vw, 62px); }
   .hero .event-copy { font-size: 17px; }
   .section { padding-block: 42px; }
-  .artist-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 34px 24px; }
-  .artist { grid-column: span 4; }
-  .artist:nth-child(n+4) { grid-column: span 3; }
+  .artist-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 34px 24px; }
+  .timetable { display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, auto); grid-auto-flow: column; column-gap: 24px; }
   .artist p, .set-grid p { font-size: 16px; }
   .artist .artist__role { font-size: 12px; }
   .events-grid, .set-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }

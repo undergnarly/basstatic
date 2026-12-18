@@ -666,6 +666,14 @@
       "subtitle": "PURE! Records and Basstatic Crew",
       "date": "2026-12-26",
       "doorsTime": "19:00",
+      "timetable": [
+        { "time": "19:00", "act": "Doors open · Warm-up B2B (TBC)" },
+        { "time": "20:00", "act": "Roza Mozes × IMLINE" },
+        { "time": "21:00", "act": "Vokvi × Muvs" },
+        { "time": "22:00", "act": "Roba Grow × Linda" },
+        { "time": "23:00", "act": "Bian × Masagi" },
+        { "time": "00:00", "act": "Roza Mozes × IMLINE × Vokvi × Muvs" }
+      ],
       "venue": "Nuanu, Block 42",
       "location": "Bali",
       "prices": { "earlyBird": "Rp 150K", "general": "Rp 200K" },
@@ -681,6 +689,12 @@
           "role": "PURE! Records",
           "photo": "media/artists/linda.webp",
           "bio": "Linda weaves deep basslines and syncopated percussion through house and techno."
+        },
+        {
+          "name": "Masagi",
+          "role": "PURE! Records",
+          "photo": "media/artists/masagi.webp",
+          "bio": "Masagi mixes disco and house grooves with twisting basslines, breaks and techno."
         },
         {
           "name": "IMLINE",
