@@ -24,7 +24,11 @@ The [PURE! Records deck](https://www.scribd.com/document/890136671/PURE-Records-
 - Muvs — restored the original event 11 bio and role from `7b4fb20`.
 - Roza Mozes — [Batik Boy Radio 054](https://www.batikboy.com/pages/batik-boy-radio) and the published [Basstatic lineup](https://basstatic.net/events/9/).
 
-The four existing Basstatic crew portraits are unchanged. Both pages show seven bios inline, with the three guests and four crew members grouped by row on desktop.
+The organizer supplied the running order on 18 December. Doors open at 19:00 WITA. The warm-up B2B is tentative. Five scheduled sets follow from 20:00 through the midnight set on 27 December. Both pages use the timetable in `data/events.json`.
+
+Masagi joins Bian at 23:00. The portrait comes from his [Bandcamp profile](https://masagi.bandcamp.com/album/fana-ep) and the sound description follows [Resident Advisor](https://ra.co/dj/masagi/biography). Both pages now show eight artists.
+
+The video starts directly below the sticky navigation. Checked for a zero-pixel gap on mobile and desktop.
 
 ## Live sets and snow
 
