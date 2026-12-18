@@ -8,6 +8,7 @@ Updated 11 December 2026 from the event materials in Basstatic Crew and the publ
 - Megatix ticket selection verified on 11 December: Early Bird Rp 150,000; Super Bass ticket Rp 200,000. Paid ticket descriptions include Nuanu entry and one drink. Checkout availability and final fees remain on Megatix.
 - Line-up verified visually in `BASSTATIC_x_PURE_v6_BEZ_DVIZHENIYA.mp4` shared in the crew chat on 1 December: Bian, Linda, Vokvi, Muvs, Roba Grow, Roza Mozes. These are not set times or a running order. Roza's full name follows the clarification accompanying the video.
 - Current promo: `IMG_0937.mp4`, shared on 10 December. Optimized for the site as `hero.mp4`: H.264, 640 × 616, 9.97 seconds, 1,390,604 bytes, no audio track.
+- The video fills the viewport width below 760 px. A centered 632 × 616 crop hides the dark edge pixels in the original video without stretching it. The desktop layout keeps the poster beside the event details.
 - Poster: https://media.megatix.com.au/e/80230/0Vof3S9UTaAEC3BW3hnOdjekN2lIVfA3kqzQ54JS.jpg. Optimized as 800 × 800 WebP, 228,168 bytes.
 - On 18 December the Instagram repost offer was withdrawn. The homepage and event page now direct visitors to Megatix for tickets.
 - On 17 December the organizer confirmed IMLINE as the seventh artist. Her portrait comes from the [SoundCloud profile](https://soundcloud.com/imlinedubz) used for event 10. [Dub Raw](https://t.me/dubraw/876) describes her dungeon dubstep roots and 130–170 BPM range.
