@@ -50,7 +50,8 @@ body { max-width: 1080px; background-image: none; }
 .section { max-width: none; padding-block: 32px; }
 .hero { min-height: auto; display: grid; gap: 24px; padding: 80px 20px 34px; align-items: center; }
 .hero .hero__poster { position: relative; inset: auto; border-radius: 8px; will-change: auto; }
-.hero .hero__poster video { display: block; width: 100%; height: auto; aspect-ratio: 848 / 816; object-fit: contain; background: #fff8ec; }
+/* The 640 × 616 clip has dark outer columns. Crop four pixels per side. */
+.hero .hero__poster video { display: block; width: 100%; height: auto; aspect-ratio: 632 / 616; object-fit: cover; background: #fff8ec; }
 .hero .hero__poster::after { display: none; }
 .hero .hero__content { position: relative; inset: auto; padding: 0; text-align: left; }
 .hero h1 { font-size: clamp(32px, 10.3vw, 54px); margin: 8px 0 16px; line-height: 1.12; letter-spacing: -0.02em; }
@@ -103,6 +104,9 @@ body { max-width: 1080px; background-image: none; }
 .clip-archive video { width: 100%; max-height: 62vh; background: #13182a; border-radius: 8px; margin-top: 16px; }
 :focus-visible { outline: 3px solid #7b2397; outline-offset: 4px; }
 @media (max-width: 759px) {
+  .hero { grid-template-columns: minmax(0, 1fr); padding-inline: 0; }
+  .hero .hero__poster { border-radius: 0; }
+  .hero .hero__content { padding-inline: 20px; }
   .artist:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; grid-template-rows: auto auto 1fr; }
   .artist:last-child:nth-child(odd) img { grid-row: 1 / 4; }
   .artist:last-child:nth-child(odd) h3 { margin-top: 0; }
@@ -120,7 +124,7 @@ body { max-width: 1080px; background-image: none; }
   .nav__logo { letter-spacing: .5px; }
 }
 @media (min-width: 540px) and (max-width: 759px) {
-  .hero { max-width: 510px; margin-inline: auto; }
+  .hero .hero__content { max-width: 510px; margin-inline: auto; }
 }
 @media (min-width: 760px) {
   .nav { padding-block: 12px; }
