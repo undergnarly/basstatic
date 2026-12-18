@@ -9,9 +9,9 @@ Updated 11 December 2026 from the event materials in Basstatic Crew and the publ
 - Line-up verified visually in `BASSTATIC_x_PURE_v6_BEZ_DVIZHENIYA.mp4` shared in the crew chat on 1 December: Bian, Linda, Vokvi, Muvs, Roba Grow, Roza Mozes. These are not set times or a running order. Roza's full name follows the clarification accompanying the video.
 - Current promo: `IMG_0937.mp4`, shared on 10 December. Optimized for the site as `hero.mp4`: H.264, 640 × 616, 9.97 seconds, 1,390,604 bytes, no audio track.
 - Poster: https://media.megatix.com.au/e/80230/0Vof3S9UTaAEC3BW3hnOdjekN2lIVfA3kqzQ54JS.jpg. Optimized as 800 × 800 WebP, 228,168 bytes.
-- Guest list instructions are from Megatix: repost the event on Instagram Stories and tag `@basstatic_soundsystem`; private accounts send a screenshot by Instagram DM. No website registration form is provided.
+- On 18 December the Instagram repost offer was withdrawn. The homepage and event page now direct visitors to Megatix for tickets.
 - On 17 December the organizer confirmed IMLINE as the seventh artist. Her portrait comes from the [SoundCloud profile](https://soundcloud.com/imlinedubz) used for event 10. [Dub Raw](https://t.me/dubraw/876) describes her dungeon dubstep roots and 130–170 BPM range.
-- The [November PURE! Sessions post](https://www.instagram.com/p/DfglHajEciC/) tags Linda. The December guest list links to the [Basstatic profile](https://www.instagram.com/basstatic_soundsystem/).
+- The [November PURE! Sessions post](https://www.instagram.com/p/DfglHajEciC/) tags Linda.
 
 ## Artist sources checked 17 December 2026
 
